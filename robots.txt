@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bibleandancienttexts.github.io/sitemap.xml
